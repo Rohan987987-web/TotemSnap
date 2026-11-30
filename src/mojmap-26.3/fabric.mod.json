@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "hovertotem",
+  "version": "1.0.0",
+  "name": "TotemSnap",
+  "description": "Hover a totem in your inventory and it snaps into your offhand. Created by _____rohan1.",
+  "authors": ["_____rohan1"],
+  "license": "MIT",
+  "icon": "assets/hovertotem/icon.png",
+  "environment": "client",
+  "mixins": ["hovertotem.mixins.json"],
+  "depends": { "java": ">=25", "minecraft": "~26.3", "fabricloader": ">=0.19.5" }
+}

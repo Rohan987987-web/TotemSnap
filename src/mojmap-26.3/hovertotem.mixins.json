@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "hovertotem.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["ContainerScreenAccessor", "MinecraftMixin", "InventoryScreenMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
