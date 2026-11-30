@@ -9,7 +9,6 @@ Created by **_____rohan1**.
 - Hover a totem in any inventory/chest screen: it moves to the offhand.
 - If the offhand already has a totem, the next one goes to a hotbar slot you choose (**Refill Slot**, 1-9 or OFF).
 - Two vanilla-style buttons above the survival inventory: **TotemSnap: ON/OFF** and **Refill Slot: N**.
-- Settings are saved in `config/hovertotem.properties` (`enabled`, `delay`, `hotbarSlot`).
 
 > This mod automates an inventory action. Some servers do not allow that, so check the server rules before using it.
 
